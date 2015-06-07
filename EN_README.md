@@ -75,9 +75,22 @@ At this moment, two algorithms for name generation are implemented:
 
 Existing generators:
 
-* pynames.russian.PaganNamesGenerator
+* pynames.elven.DnDNamesGenerator
+* pynames.elven.WarhammerNamesGenerator
+* pynames.goblin.GobberFullnameGenerator
+* pynames.goblin.GoblinGenerator
+* pynames.iron_kingdoms.CaspianMidlunderSuleseFullnameGenerator
+* pynames.iron_kingdoms.DwarfFullnameGenerator
+* pynames.iron_kingdoms.GobberFullnameGenerator == pynames.goblin.GobberFullnameGenerator
+* pynames.iron_kingdoms.IossanNyssFullnameGenerator
+* pynames.iron_kingdoms.KhadoranFullnameGenerator
+* pynames.iron_kingdoms.OgrunFullnameGenerator
+* pynames.iron_kingdoms.RynFullnameGenerator
+* pynames.iron_kingdoms.ThurianMorridaneFullnameGenerator
+* pynames.iron_kingdoms.TordoranFullnameGenerator
+* pynames.iron_kingdoms.TrollkinFullnameGenerator
 * pynames.korean.KoreanNamesGenerator
 * pynames.mongolian.MongolianNamesGenerator
+* pynames.orc.OrcNamesGenerator
+* pynames.russian.PaganNamesGenerator
 * pynames.scandinavian.ScandinavianNamesGenerator
-* pynames.elven.WarhammerNamesGenerator
-* pynames.elven.DnDNamesGenerator
